@@ -2,7 +2,7 @@
 
 ## Bounded Context란?
 
-Bounded Context는 도메인 모델(비즈니스 개념)이 **명확한 의미를 가지는 경계(Boundary)**를 의미합니다. 즉, **"보편 언어(Ubiquitous Language)가 적용되는 범위"**입니다.
+Bounded Context는 도메인 모델(비즈니스 개념)이 **명확한 의미를 가지는 경계(Boundary)** 를 의미합니다. 즉, **"보편 언어(Ubiquitous Language)가 적용되는 범위"** 입니다.
 
 대규모 시스템에서는 하나의 단어(용어)가 전체 시스템에서 동일한 의미로 사용되기 어렵습니다. Bounded Context는 이 의미의 모호함을 해결하기 위해 모델을 문맥별로 격리합니다.
 
